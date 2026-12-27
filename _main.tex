@@ -1,5 +1,5 @@
 \input{_constants}
-\cameraready % \review OR \arxiv OR \cameraready
+\review % \review OR \arxiv OR \cameraready
 
 \pdfoutput=1
 \documentclass[10pt,twocolumn,letterpaper]{article}
@@ -20,6 +20,11 @@
 \input{03_method}
 
 \input{10_conclusion}
+
+\ifreview
+    \ifdefstring{\confName}{CVPR}{\input{10_llm_usage}}{}
+\fi
+% For the CVPR camera-ready version, disclose AI-generated content in the acknowledgments.
 
 {\small
 \bibliographystyle{ieeenat_fullname}

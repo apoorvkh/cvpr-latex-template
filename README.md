@@ -15,12 +15,6 @@ Compile with `_main.tex` as the main document.
 - Set `\review` OR `\arxiv` OR `\cameraready` in [line 2 of `_main.tex`](https://github.com/apoorvkh/cvpr-latex-template/blob/main/_main.tex#L2).
 - In arXiv mode, `12_appendix.tex` (i.e. the supplemental material) will be appended as appendices.
 
-### CVPR 2027 disclosure
-
-In `\review` mode, replace the placeholder in [`10_llm_usage.tex`](10_llm_usage.tex) with your anonymous **LLM Usage Statement**. CVPR requires this section even if you used no generative AI tools. It appears after the conclusion and before the references, outside the eight-page limit.
-
-For the camera-ready version, disclose any AI-generated content in the acknowledgments. See the [CVPR 2027 author guidelines](https://cvpr.thecvf.com/Conferences/2027/AuthorGuidelines) for details.
-
 ## 🔬 Main sections
 
 - Update the abstract in `00_abstract.tex`
